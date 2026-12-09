@@ -19,7 +19,7 @@ I'm a IT undergraduate passionate about technology, software development, and ex
 - Internet of Things (IoT)
 - Artificial Intelligence
 - Software Quality Assurance
-- Management of information systems
+- Management of Information systems
 
 
 ## 🛠️ Technical Skills
