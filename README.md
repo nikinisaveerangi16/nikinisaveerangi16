@@ -57,6 +57,10 @@ I'm a IT undergraduate passionate about technology, software development, and ex
 ## 🤝 Connect With Me
 - **LinkedIn:** www.linkedin.com/in/nikini-pabasara-saveerangi-643953239
 - **GitHub:**https://github.com/nikinisaveerangi16
+## 📊 GitHub Statistics
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nikinisaveerangi16&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nikinisaveerangi16&layout=compact&theme=default)
 ---
 ⭐ Always learning, exploring, and building!
